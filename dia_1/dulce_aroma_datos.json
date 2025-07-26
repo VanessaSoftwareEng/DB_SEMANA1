@@ -1,0 +1,21 @@
+{
+  "cliente": {
+    "nombre": "Carlos Pérez",
+    "telefono": "987654321",
+    "pedidos": [
+      {
+        "fecha": "2025-07-20",
+        "productos": [
+          { "nombre": "Café latte", "cantidad": 1, "precio": 3.50 },
+          { "nombre": "Croissant", "cantidad": 2, "precio": 2.00 }
+        ]
+      },
+      {
+        "fecha": "2025-07-22",
+        "productos": [
+          { "nombre": "Empanada", "cantidad": 3, "precio": 1.50 }
+        ]
+      }
+    ]
+  }
+}
